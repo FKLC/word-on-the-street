@@ -1,0 +1,22 @@
+.DS_Store
+.venv/
+.vscode/
+
+# Node
+**/node_modules/
+
+# Wrangler local state
+**/.wrangler/
+
+# Generated data artifacts
+data/raw/
+data/db/*.sqlite
+data/db/*.db
+data/status/*.json
+logs/*.log
+
+# Compiled binaries
+tools/ocr-ingest/ocr_to_sqlite
+
+# Temp files
+**/.tmp/

@@ -1,0 +1,19 @@
+{
+  "name": "word-on-the-street",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker + D1 full-text search app for Mapillary OCR detections",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "bootstrap:local": "bash scripts/bootstrap-local.sh",
+    "dev:local": "wrangler dev --local --port 8787"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260220.0",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.4.0"
+  }
+}

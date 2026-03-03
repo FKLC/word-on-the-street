@@ -1,0 +1,13 @@
+name = "word-on-the-street"
+main = "app/worker.ts"
+compatibility_date = "2026-03-02"
+
+[assets]
+directory = "./web"
+
+[vars]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wots"
+database_id = "2cd524cf-1437-4362-bd87-b10da55f6157"

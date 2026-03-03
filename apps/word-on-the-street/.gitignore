@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.tmp/
+*.sqlite
+*.db
+*.log
+db/data_dump.sql
+.DS_Store
